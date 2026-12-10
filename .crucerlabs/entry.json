@@ -6,7 +6,7 @@
   "area": "/llm · espacio",
   "status": "2º lugar · finalista internacional",
   "year": 2023,
-  "date": "2023-10-06",
+  "date": "2023-10-07",
   "tagline": "Un fin de semana para construir TARS, un agente de viajes interplanetarios que responde por WhatsApp.",
   "links": [
     {
@@ -25,7 +25,7 @@
     },
     {
       "label": "fechas",
-      "value": "6 al 8 de octubre de 2023"
+      "value": "7 y 8 de octubre de 2023"
     },
     {
       "label": "stack",
@@ -41,40 +41,18 @@
   "blocks": [
     {
       "type": "text",
-      "span": "half",
-      "kicker": "01 // idea",
-      "title": "Una agencia de viajes espacial",
+      "kicker": "01 // contexto",
+      "title": "Un agente de viajes para el sistema solar",
       "body": [
-        "TARS contesta por WhatsApp sobre planetas y arma planes de viaje con cálculos orbitales."
-      ]
-    },
-    {
-      "type": "list",
-      "span": "half",
-      "kicker": "02 // cómo funciona",
-      "title": "Las piezas",
-      "items": [
-        {
-          "title": "WhatsApp",
-          "body": "Conexión directa con Baileys."
-        },
-        {
-          "title": "LangChain",
-          "body": "Decide qué herramienta usar."
-        },
-        {
-          "title": "AstroCalc",
-          "body": "Plugin en Python para distancias y trayectorias."
-        },
-        {
-          "title": "Consultor",
-          "body": "Pregunta a los datos en lenguaje natural."
-        }
+        "En NASA Space Apps 2023, el 7 y 8 de octubre, construimos TARS para el reto Planetary Tourism Office. El reto pedía imaginar una oficina de turismo espacial del futuro: una herramienta que arme itinerarios a los cuerpos principales del sistema solar y que, de paso, enseñe sobre ellos a quien la usa hoy. Esa edición reunió a 57,999 participantes registrados de 152 países y territorios.",
+        "TARS (Tourism Agency Real Space) atiende por WhatsApp, conectado con Baileys. Un agente de LangChain sobre GPT-4 decide qué herramienta usar: fichas de los ocho planetas, un catálogo de cuatro cohetes (SLS, Saturn V, Falcon Heavy y Delta IV Heavy) y un cálculo de tiempo de viaje. Su prompt le prohíbe inventar datos: todo lo que responde sale de esas herramientas.",
+        "El cálculo vive en AstroCalc, un plugin en Python que carga las efemérides DE421 con Skyfield, ubica a los dos planetas en la fecha pedida, mide la distancia entre ellos y la divide entre la velocidad del cohete. Cada conversación se guarda en PostgreSQL, así el agente conserva el contexto entre mensajes.",
+        "El equipo quedó en 2º lugar y fue finalista internacional."
       ]
     },
     {
       "type": "gallery",
-      "kicker": "03 // captura",
+      "kicker": "02 // captura",
       "title": "Galería",
       "items": [
         {
@@ -85,7 +63,7 @@
     },
     {
       "type": "people",
-      "kicker": "04 // quién compitió",
+      "kicker": "03 // quién compitió",
       "title": "Equipo",
       "people": [
         {
