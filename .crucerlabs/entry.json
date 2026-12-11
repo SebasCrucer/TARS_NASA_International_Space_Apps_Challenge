@@ -1,13 +1,18 @@
 {
-  "$schema": "https://crucerlabs.com/schema/v1.json",
+  "$schema": "https://crucerlabs.com/schema/v2/entry.json",
   "kind": "hack",
   "slug": "nasa-space-apps-2023",
-  "title": "NASA Space Apps 2023",
-  "area": "/llm · espacio",
-  "status": "2º lugar · finalista internacional",
-  "year": 2023,
+  "name": "NASA Space Apps 2023",
+  "description": "Un fin de semana para construir TARS, un agente de viajes interplanetarios que responde por WhatsApp.",
   "date": "2023-10-07",
-  "tagline": "Un fin de semana para construir TARS, un agente de viajes interplanetarios que responde por WhatsApp.",
+  "category": "llm",
+  "keywords": [
+    "espacio"
+  ],
+  "image": "tars-page.webp",
+  "badges": [
+    "2º lugar · finalista internacional"
+  ],
   "links": [
     {
       "label": "/github ↗",
@@ -37,7 +42,6 @@
     "label": "y finalista internacional",
     "note": "octubre 2023"
   },
-  "cover": "tars-page.webp",
   "blocks": [
     {
       "type": "text",
