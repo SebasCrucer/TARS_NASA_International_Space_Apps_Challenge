@@ -1,0 +1,89 @@
+{
+  "$schema": "https://crucerlabs.com/schema/v2/entry.json",
+  "inLanguage": "en",
+  "kind": "hack",
+  "slug": "nasa-space-apps-2023",
+  "name": "NASA Space Apps 2023",
+  "description": "One weekend to build TARS, an interplanetary travel agent that answers on WhatsApp.",
+  "date": "2023-10-07",
+  "category": "llm",
+  "keywords": [
+    "space"
+  ],
+  "image": "tars-page.webp",
+  "badges": [
+    "2nd place · international finalist"
+  ],
+  "links": [
+    {
+      "label": "/github ↗",
+      "url": "https://github.com/SebasCrucer/TARS_NASA_International_Space_Apps_Challenge"
+    }
+  ],
+  "facts": [
+    {
+      "label": "result",
+      "value": "2nd place · international finalist"
+    },
+    {
+      "label": "project",
+      "value": "TARS"
+    },
+    {
+      "label": "dates",
+      "value": "October 7 and 8, 2023"
+    },
+    {
+      "label": "stack",
+      "value": "TypeScript · LangChain · PostgreSQL · Python"
+    }
+  ],
+  "highlight": {
+    "value": "2nd",
+    "label": "and international finalist",
+    "note": "October 2023"
+  },
+  "blocks": [
+    {
+      "type": "text",
+      "kicker": "01 // context",
+      "title": "A travel agent for the solar system",
+      "body": [
+        "At NASA Space Apps 2023, on October 7 and 8, we built TARS for the Planetary Tourism Office challenge. The challenge asked to imagine a space tourism office of the future: a tool that plans itineraries to the main bodies of the solar system and, along the way, teaches today's users about them. That edition brought together 57,999 registered participants from 152 countries and territories.",
+        "TARS (Tourism Agency Real Space) answers on WhatsApp, connected through Baileys. A LangChain agent on GPT-4 decides which tool to use: fact sheets for the eight planets, a catalog of four rockets (SLS, Saturn V, Falcon Heavy and Delta IV Heavy) and a travel time calculation. Its prompt forbids it from making up data: everything it answers comes from those tools.",
+        "The calculation lives in AstroCalc, a Python plugin that loads the DE421 ephemerides with Skyfield, places both planets on the requested date, measures the distance between them and divides it by the rocket's speed. Each conversation is stored in PostgreSQL, so the agent keeps the context between messages.",
+        "The team placed 2nd and was an international finalist."
+      ]
+    },
+    {
+      "type": "gallery",
+      "kicker": "02 // screenshot",
+      "title": "Gallery",
+      "items": [
+        {
+          "src": "tars-page.webp",
+          "caption": "the landing page: Tourism Agency Real Space"
+        }
+      ]
+    },
+    {
+      "type": "people",
+      "kicker": "03 // who competed",
+      "title": "Team",
+      "people": [
+        {
+          "name": "Diego Cruz",
+          "handle": "SebasCrucer"
+        },
+        {
+          "name": "ZiftK",
+          "handle": "ZiftK"
+        },
+        {
+          "name": "Gabriel Gudiño",
+          "handle": "Gabriels114"
+        }
+      ]
+    }
+  ]
+}
